@@ -62,13 +62,19 @@ export default function Experience() {
                         {item.role}
                       </h3>
 
-                      <div className="flex items-center gap-2 text-sm text-secondary/80 mb-4">
+                      <div className="flex items-center gap-2 text-sm text-secondary/80 mb-3">
                         <span className="font-semibold">{item.company}</span>
                         <span className="text-white/20">&middot;</span>
                         <span className="flex items-center gap-1 text-white/40 text-xs">
                           <MapPin size={11} /> {item.location}
                         </span>
                       </div>
+
+                      {item.progression && (
+                        <p className="text-xs font-mono text-emerald-400/80 mb-3">
+                          {item.progression}
+                        </p>
+                      )}
 
                       {/* Tags */}
                       <div className="flex flex-wrap gap-2 mb-4">

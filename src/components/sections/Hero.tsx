@@ -178,11 +178,13 @@ export default function Hero() {
               <span className="font-mono text-primary font-medium">{'>'}</span>
               <TypeAnimation
                 sequence={[
-                  'Data Analyst · SQL & Python Pipelines',
+                  'Data Analyst · SQL & Python/pandas Pipelines',
                   2200,
                   'Power BI Developer · DAX & Interactive Dashboards',
                   2200,
-                  'Data Governance Analyst · DAMA-DMBOK Standards',
+                  'SQL Developer · T-SQL, CTEs & Validation Scripts',
+                  2200,
+                  'Data Governance Analyst · Collibra & DAMA-DMBOK',
                   2200,
                   'D365 F&O Developer · Treasury Management',
                   2200,
@@ -199,7 +201,7 @@ export default function Hero() {
               variants={staggerItem}
               className="text-sm sm:text-base text-white/60 leading-relaxed mb-8 max-w-xl"
             >
-              Hi, I'm <strong className="text-white font-semibold">Bhagabata Brahma</strong>. B.Tech Computer Science graduate (CGPA 8.04, Class of 2026) with hands-on internship experience profiling 5,000+ B2B customer records, authoring 20+ production T-SQL queries, and publishing 3 interactive Power BI dashboards.
+              Hi, I'm <strong className="text-white font-semibold">Bhagabata Brahma</strong>. B.Tech Computer Science graduate (CGPA 8.04, 2022–2026) with hands-on internship experience profiling 5,000+ B2B customer records, authoring 20+ T-SQL queries, publishing 3 interactive Power BI reports, and applying Collibra &amp; DAMA-DMBOK data governance.
             </motion.p>
 
             {/* Primary Action Buttons */}
@@ -281,8 +283,8 @@ export default function Hero() {
                   ]
                 : [
                     { value: '$817.86K', label: 'Pizza Sales Analyzed' },
+                    { value: '34.6K+', label: 'UrbanCart Rows Modeled' },
                     { value: '3', label: 'Power BI Reports' },
-                    { value: '48.6K', label: 'Transaction Rows' },
                     { value: '300+', label: 'Duplicates Cleared' },
                   ]
               ).map((stat) => (
@@ -358,8 +360,8 @@ export default function Hero() {
                   <Database size={15} />
                 </div>
                 <div>
-                  <div className="text-[9px] font-mono text-white/50">SQL & Governance</div>
-                  <div className="text-xs font-bold text-white">DAMA-DMBOK</div>
+                  <div className="text-[9px] font-mono text-white/50">Data Governance</div>
+                  <div className="text-xs font-bold text-white">Collibra · DAMA-DMBOK</div>
                 </div>
               </motion.div>
 

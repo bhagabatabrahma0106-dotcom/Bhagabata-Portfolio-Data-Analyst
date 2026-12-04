@@ -14,12 +14,7 @@ const themeMap: Record<string, { accent: string; second: string; badge: string }
   indigo:  { accent: '#6366F1', second: '#8B5CF6', badge: 'Completed' },
 };
 
-const allCerts = [
-  ...certifications,
-  { title: 'Data Analytics Essentials',  issuer: 'LinkedIn Learning',  date: 'Completed', color: 'purple' },
-  { title: 'Power BI for Beginners',     issuer: 'Microsoft Learn',    date: 'Completed', color: 'orange' },
-  { title: 'Python for Data Science',    issuer: 'Coursera',           date: 'Completed', color: 'pink'   },
-];
+const allCerts = [...certifications];
 
 export default function Certificates() {
   const [hovered, setHovered] = useState<number | null>(null);

@@ -67,7 +67,7 @@ export default function Loader() {
         animate={{ opacity: 1 }}
         transition={{ delay: 0.5, duration: 0.6 }}
       >
-        Data Analyst · Data Governance Specialist
+        Data Analyst · Power BI &amp; SQL Developer
       </motion.p>
 
       {/* Progress bar track */}

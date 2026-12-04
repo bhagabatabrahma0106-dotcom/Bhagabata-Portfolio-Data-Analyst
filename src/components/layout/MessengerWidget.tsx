@@ -22,7 +22,7 @@ export default function MessengerWidget() {
     {
       id: 'welcome',
       sender: 'bot',
-      text: "Hola! 👋 I'm Bhagabata. I help teams turn raw data into verified decisions through SQL, Power BI, and DAMA-DMBOK data governance.",
+      text: "Hola! 👋 I'm Bhagabata. I help teams turn raw data into verified decisions through SQL, Power BI, and Collibra / DAMA-DMBOK data governance.",
       time: 'Just now',
       actions: [
         {
@@ -74,7 +74,7 @@ export default function MessengerWidget() {
         {
           id: String(Date.now() + 1),
           sender: 'bot',
-          text: 'I am actively open to Data Analyst, Power BI Developer, and Data Governance roles in Bengaluru or Remote. I hold a B.Tech in CSE (CGPA 8.04, Class of 2026) with internship experience at Data Gyan and Gohra Technologies.',
+          text: 'I am actively open to Data Analyst, Power BI Developer, SQL Developer, and Data Governance roles in Bengaluru or Remote. I hold a B.Tech in CSE (CGPA 8.04, 2022–2026) with internship experience at Data Gyan and Gohra Technologies.',
           time: now,
           actions: [
             {
@@ -102,7 +102,7 @@ export default function MessengerWidget() {
         {
           id: String(Date.now() + 1),
           sender: 'bot',
-          text: 'I have designed and published 3 production reports using DAX measures, Power Query ETL, and Star Schema modeling. Key projects include the Pizza Sales Performance Analysis ($817.86K revenue, 48.6K rows) and E-Commerce Order Analysis.',
+          text: 'I have designed and published 3 production Power BI reports using DAX measures, Power Query, and data modelling. Key projects include Pizza Sales Performance Analysis ($817.86K revenue, 48,620 rows) and UrbanCart Sales & Customer Analytics (34,657 raw rows, 5 linked tables, 2-page report).',
           time: now,
           actions: [
             {

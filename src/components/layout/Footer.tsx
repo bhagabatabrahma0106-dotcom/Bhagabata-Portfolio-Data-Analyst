@@ -17,11 +17,11 @@ export default function Footer() {
             bhagabata brahma<span className="text-primary font-mono">.</span>
           </div>
           <div className="text-xs sm:text-sm text-white/50 font-mono">
-            Data Analyst · Power BI Developer · Class of 2026
+            Data Analyst · Power BI &amp; SQL Developer · Data Governance
           </div>
           <div className="flex items-center justify-center md:justify-start gap-1.5 text-[11px] font-mono text-white/35 mt-1">
             <MapPin size={11} className="text-primary/70" />
-            <span>Whitefield, Bengaluru, Karnataka, India</span>
+            <span>Whitefield, Bengaluru, KA 560066</span>
           </div>
         </div>
 

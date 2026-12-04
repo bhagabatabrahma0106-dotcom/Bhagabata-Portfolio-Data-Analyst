@@ -33,7 +33,7 @@ const bulletMap: Record<string, string[]> = {
   'Dashboard Development':               ['Interactive dashboards', 'DAX measures & modelling', 'KPI storytelling'],
   'SQL Development & Query Optimisation': ['20+ T-SQL queries', 'Multi-source consolidation', 'Pre & post-load checks'],
   'ETL Pipeline Development':            ['20+ T-SQL queries', 'Multi-source consolidation', 'Pre & post-load checks'],
-  'Data Governance Consulting':          ['DAMA-DMBOK standards', '15+ business glossary terms', 'Asset metadata & lineage'],
+  'Data Governance Consulting':          ['Collibra & DAMA-DMBOK', '15+ business glossary terms', 'Asset metadata & lineage'],
   'D365 F&O Development & Analysis':     ['X++ & AOT customization', 'FD Treasury lifecycle', 'Approval workflows & audit'],
   'ERP Data Analysis':                   ['X++ & AOT customization', 'FD Treasury lifecycle', 'Approval workflows & audit'],
   'Data Quality Management':             ['98%+ accuracy achieved', '300+ duplicates removed', '6 data quality categories'],

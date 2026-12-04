@@ -123,6 +123,11 @@ export default function About() {
                       <div className="text-xs font-semibold text-secondary mb-2">
                         {edu.institution}
                       </div>
+                      {edu.relevant && (
+                        <p className="text-[11px] text-white/55 mb-2 leading-relaxed">
+                          <span className="text-white/75 font-semibold">Relevant:</span> {edu.relevant}
+                        </p>
+                      )}
                       <div className="flex items-center gap-1 text-[11px] font-mono text-white/40">
                         <MapPin size={11} />
                         <span>{edu.location}</span>

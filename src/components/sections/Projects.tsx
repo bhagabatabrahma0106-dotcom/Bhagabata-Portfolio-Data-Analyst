@@ -122,12 +122,12 @@ const EdTechDashboard = () => {
         </div>
       </div>
 
-      {/* â”€â”€ KPI Row â”€â”€ */}
+      {/* ── KPI Row ── */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-white/[0.04] border-b border-white/5">
         {[
-          { label: 'Apps Analyzed', value: 42,  suffix: '',   dec: 0, delta: 'â†‘ +12%',  color: '#00F5FF' },
-          { label: 'Avg Rating',    value: 4.3, suffix: 'â˜…',  dec: 1, delta: 'â†‘ +0.4',  color: '#8B5CF6' },
-          { label: 'ML Accuracy',   value: 91,  suffix: '%',  dec: 0, delta: 'â†‘ +3%',   color: '#10B981' },
+          { label: 'Apps Analyzed', value: 42,  suffix: '',   dec: 0, delta: '↑ +12%',  color: '#00F5FF' },
+          { label: 'Avg Rating',    value: 4.3, suffix: '★',  dec: 1, delta: '↑ +0.4',  color: '#8B5CF6' },
+          { label: 'ML Accuracy',   value: 91,  suffix: '%',  dec: 0, delta: '↑ +3%',   color: '#10B981' },
         ].map((kpi) => (
           <div key={kpi.label} className="bg-[#070B14] px-3 py-2.5">
             <div className="text-[8.5px] font-mono text-white/25 uppercase tracking-wide mb-0.5">{kpi.label}</div>
@@ -204,7 +204,7 @@ const EdTechDashboard = () => {
                             className="absolute right-1 top-1/2 -translate-y-1/2 px-1.5 py-0.5 rounded text-[8px] font-mono font-bold z-10"
                             style={{ background: d.color, color: '#000' }}
                           >
-                            {d.installs}M · â˜…{d.rating}
+                            {d.installs}M · ★{d.rating}
                           </motion.div>
                         )}
                       </AnimatePresence>
@@ -232,7 +232,7 @@ const EdTechDashboard = () => {
               className="pt-1"
             >
               <div className="text-[8.5px] font-mono text-white/20 uppercase tracking-widest mb-2">
-                Average Rating Trend (Janâ€“Jul)
+                Average Rating Trend (Jan–Jul)
               </div>
               <div className="relative h-[80px]">
                 <svg width="100%" height="100%" viewBox="0 0 260 80" preserveAspectRatio="none">
@@ -410,37 +410,37 @@ const PipelineVisual = () => {
     {
       icon: <Database size={14} />,
       label: 'Sources',
-      sub: '8+ channels',
+      sub: '5,000+ rows',
       color: '#00F5FF',
-      detail: 'LinkedIn · Conferences · Vendor lists · 10K+ records',
+      detail: 'Multi-source B2B customer records & 5 Excel/Sheets templates',
     },
     {
       icon: <GitBranch size={14} />,
-      label: 'ETL',
-      sub: '50+ scripts',
+      label: 'Python & SQL',
+      sub: '20+ T-SQL',
       color: '#8B5CF6',
-      detail: 'SQL Server ETL scripts for extraction, transform & load',
+      detail: 'pandas deduplication (300+ removed) & 20+ T-SQL queries',
     },
     {
       icon: <Shield size={14} />,
       label: 'Governance',
-      sub: 'Collibra',
+      sub: 'DAMA-DMBOK',
       color: '#10B981',
-      detail: 'Policy mgmt · Asset onboarding · Business glossary',
+      detail: 'Collibra · Data lineage, 15+ glossary terms & 12 asset metadata',
     },
     {
       icon: <Layers size={14} />,
-      label: 'Master DB',
-      sub: 'SQL Server',
+      label: 'Validation',
+      sub: '98%+ Acc.',
       color: '#F59E0B',
-      detail: 'Unified master dataset reducing 8+ source fragmentation',
+      detail: 'Pre-/post-load SQL checks across 6 quality-issue categories',
     },
     {
       icon: <BarChart2 size={14} />,
-      label: 'Dashboards',
-      sub: '5+ Tableau',
+      label: 'Power BI',
+      sub: '3 Reports',
       color: '#EC4899',
-      detail: 'Tableau dashboards · Reduced reporting time by ~30%',
+      detail: 'Power Query & DAX KPI views for leads, conversions & reach',
     },
   ];
 
@@ -540,9 +540,9 @@ const PipelineVisual = () => {
       {/* Impact metrics */}
       <div className="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-1.5">
         {[
-          { label: 'Records',     value: 10000, suffix: '+', color: '#00F5FF' },
-          { label: 'Quality â†‘',   value: 25,    suffix: '%', color: '#10B981' },
-          { label: 'Issues Fixed',value: 500,   suffix: '+', color: '#8B5CF6' },
+          { label: 'Records',     value: 5000, suffix: '+', color: '#00F5FF' },
+          { label: 'Accuracy',    value: 98,   suffix: '%+', color: '#10B981' },
+          { label: 'Dupes Fixed', value: 300,  suffix: '+', color: '#8B5CF6' },
         ].map((m) => (
           <div
             key={m.label}
@@ -727,53 +727,25 @@ const ProjectCard = ({ title, description, period, source, tools, featured, gith
 export default function Projects() {
   const projects = [
     {
-      title: 'Data Management & BI Pipeline',
-      description:
-        'Consolidated 5,000+ B2B customer records from LinkedIn, conferences, and vendor lists into a SQL Server master dataset. Authored 20+ T-SQL queries, applied Python/pandas to remove 300+ duplicates, and validated six data-quality categories — achieving 98%+ master-data accuracy. Built three Power BI reports using DAX and Power Query. Documented 15+ business glossary terms and metadata for 12 data assets using DAMA-DMBOK principles.',
-      period: 'Oct 2025 – Feb 2026',
-      source: 'Data Gyan, Bengaluru — Internship',
-      tools: ['SQL Server', 'Power BI', 'DAX', 'Power Query', 'Python', 'pandas', 'Excel'],
-      featured: true,
-      accent: '#00F5FF',
-      second: '#8B5CF6',
-      icon: <Database size={16} />,
-      viz: <PipelineVisual />,
-      tag: 'Data Pipeline',
-    },
-    {
-      title: 'EdTech App Market Analysis',
-      description:
-        "Analysed EdTech mobile app market data (installs, ratings, reviews) for 42 apps through a full analytics pipeline covering data cleaning, EDA, SQL insights, and K-Means clustering. Segmented apps into 3 performance tiers — identifying top performers like Duolingo and BYJU'S. Built an interactive Power BI dashboard visualising installs, scores, content ratings, and release trends.",
-      period: 'Ongoing',
-      source: 'Personal Project',
-      tools: ['Python', 'pandas', 'NumPy', 'SQL Server', 'Power BI', 'K-Means'],
-      featured: true,
-      github: 'https://github.com/bhagabatabrahma0106-dotcom/EdTech-Analysis',
-      accent: '#8B5CF6',
-      second: '#EC4899',
-      icon: <BarChart2 size={16} />,
-      viz: <EdTechDashboard />,
-      tag: 'ML + BI',
-    },
-    {
       title: 'Pizza Sales Performance Analysis',
       description:
-        'Analysed 48,620 transaction rows and 21,350 distinct orders (2015) using T-SQL to surface daily, hourly, and monthly demand patterns and best/worst-selling products. Total revenue: \.86K | Avg order value: \.31 | Pizzas sold: 49,574. Combined with a filterable Power BI dashboard for promotional planning and menu performance evaluation.',
+        'Analysed 48,620 sales rows / 21,350 orders (2015) using SQL Server, Power BI and DAX: $817.86K revenue and $38.31 average order value (AOV). Reported 49,574 pizzas sold (2.32/order); built Power BI views of demand, product mix and top sellers.',
       period: '2025',
-      source: 'Personal Project',
-      tools: ['Microsoft SQL Server', 'Power BI', 'DAX', 'T-SQL'],
+      source: 'Personal Project · 48,620 rows; 21,350 orders',
+      tools: ['SQL Server', 'Power BI', 'DAX', 'T-SQL'],
       featured: true,
+      github: 'https://github.com/bhagabatabrahma0106-dotcom/Pizza_Sales_Analysis',
       accent: '#F59E0B',
       second: '#F97316',
       icon: <TrendingUp size={16} />,
       viz: (
         <div className="rounded-xl p-4 bg-amber-500/5 border border-amber-500/10">
-          <div className="text-[9px] font-mono text-amber-400/60 uppercase tracking-widest mb-3">Key Metrics</div>
+          <div className="text-[9px] font-mono text-amber-400/60 uppercase tracking-widest mb-3">Key Metrics (2015)</div>
           <div className="grid grid-cols-2 gap-2">
             {[
-              { label: 'Total Revenue', value: '\.86K' },
+              { label: 'Total Revenue', value: '$817.86K' },
               { label: 'Distinct Orders', value: '21,350' },
-              { label: 'Avg Order Value', value: '\.31' },
+              { label: 'Avg Order Value', value: '$38.31' },
               { label: 'Pizzas Sold', value: '49,574' },
             ].map((m) => (
               <div key={m.label} className="rounded-lg p-2 bg-amber-500/8 border border-amber-500/15 text-center">
@@ -787,13 +759,14 @@ export default function Projects() {
       tag: 'SQL + Power BI',
     },
     {
-      title: 'E-Commerce Order Performance Analysis',
+      title: 'UrbanCart Sales & Customer Analytics',
       description:
-        'Cleaned and standardised 199 raw order lines in Excel — checking inconsistent categories, invalid dates, non-numeric prices, missing values, and outliers — before SQL Server loading. Authored T-SQL KPI queries for revenue, order volume, AOV, returns, cancellations, and repeat customers. Built Power BI views for product, category, and country trends; monthly performance; and payment mix.',
+        'Prepared 5 linked Excel tables from 34,657 source rows, documenting data-quality corrections. Built SQL Server data models and T-SQL analysis of revenue, channels, customers and returns. Developed a 2-page Power BI report with KPI cards, charts and interactive slicers.',
       period: '2025',
-      source: 'Personal Project',
-      tools: ['Excel', 'Microsoft SQL Server', 'Power BI', 'DAX', 'T-SQL'],
+      source: 'Personal Project · 34,657 raw rows; 5 tables',
+      tools: ['Excel', 'SQL Server', 'Power BI', 'T-SQL'],
       featured: true,
+      github: 'https://github.com/bhagabatabrahma0106-dotcom/UrbanCartAnalysis',
       accent: '#10B981',
       second: '#14B8A6',
       icon: <Activity size={16} />,
@@ -802,9 +775,9 @@ export default function Projects() {
           <div className="text-[9px] font-mono text-emerald-400/60 uppercase tracking-widest mb-3">Analysis Pipeline</div>
           <div className="space-y-2">
             {[
-              { step: '01', label: 'Excel Data Cleaning', detail: '199 raw order lines standardised' },
-              { step: '02', label: 'SQL KPI Queries', detail: 'Revenue, AOV, returns & repeat customers' },
-              { step: '03', label: 'Power BI Dashboard', detail: 'Product, category & country views' },
+              { step: '01', label: 'Excel Data Preparation', detail: '5 linked tables from 34,657 raw source rows' },
+              { step: '02', label: 'SQL Server Modelling', detail: 'T-SQL analysis of revenue, channels, customers & returns' },
+              { step: '03', label: '2-Page Power BI Report', detail: 'KPI cards, interactive charts & dynamic slicers' },
             ].map((s) => (
               <div key={s.step} className="flex gap-3 items-start">
                 <span className="text-[9px] font-mono text-emerald-400/50 mt-0.5">{s.step}</span>
@@ -820,12 +793,27 @@ export default function Projects() {
       tag: 'Excel + SQL + BI',
     },
     {
+      title: 'Data Management & Business Intelligence',
+      description:
+        'Authored 20+ T-SQL queries and built 5 reusable Excel/Google Sheets templates to consolidate multi-source B2B customer data. Automated deduplication with Python/pandas (removing 300+ duplicates), validated 6 quality-issue categories to 98%+ accuracy across 5,000+ records, published 3 Power BI reports, and documented lineage, 15+ glossary terms and metadata for 12 data assets.',
+      period: 'Oct 2025 – Feb 2026',
+      source: 'Data Gyan, Bengaluru — Internship',
+      tools: ['MS SQL Server', 'Power BI', 'DAX', 'Power Query', 'Excel', 'Google Sheets', 'Python/pandas'],
+      featured: true,
+      github: 'https://github.com/bhagabatabrahma0106-dotcom/End-To-End-Data-Management',
+      accent: '#00F5FF',
+      second: '#8B5CF6',
+      icon: <Database size={16} />,
+      viz: <PipelineVisual />,
+      tag: 'Data Pipeline',
+    },
+    {
       title: 'Fixed Deposit Treasury Management',
       description:
-        'Built a custom FD Treasury Management capability in Microsoft Dynamics 365 Finance & Operations using X++. Covers FD register, interest schedule, auto-numbering, Actual/365 or 360-day interest calculations, and approval workflows for accrual, payment, renewal, maturity, and premature closure. Full traceability via voucher references, audit history, and error logs.',
-      period: 'Oct 2025 – Present',
-      source: 'Gohra Technologies — Professional Project',
-      tools: ['D365 F&O', 'X++', 'AOT', 'Finance Workflows', 'SQL Server'],
+        'Developed a custom Fixed Deposit Treasury Management capability in Dynamics 365 F&O to centralise deposit bank, principal, rate, tenure, maturity date and lifecycle status. Structured 2 linked tables (FD register & interest schedule) with automatic numbering, Actual/365 or 360-day interest calculations, and approval/lifecycle workflows with voucher references, audit history and error logs.',
+      period: '6 Oct 2025 – Present',
+      source: 'Gohra Technologies — Project',
+      tools: ['Dynamics 365 F&O', 'X++', 'AOT Metadata', 'Finance Workflows'],
       featured: true,
       accent: '#6366F1',
       second: '#8B5CF6',
@@ -834,7 +822,7 @@ export default function Projects() {
         <div className="rounded-xl p-4 bg-indigo-500/5 border border-indigo-500/10">
           <div className="text-[9px] font-mono text-indigo-400/60 uppercase tracking-widest mb-3">FD Lifecycle Stages</div>
           <div className="flex flex-wrap gap-1.5">
-            {['FD Registration', 'Interest Accrual', 'Payment Processing', 'Renewal', 'Maturity', 'Premature Closure', 'Audit Trail'].map((stage) => (
+            {['FD Registration', 'Interest Accrual', 'Payment', 'Renewal', 'Maturity', 'Premature Closure', 'Audit Trail'].map((stage) => (
               <span key={stage} className="text-[9px] font-mono px-2 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300/80">
                 {stage}
               </span>
@@ -843,6 +831,21 @@ export default function Projects() {
         </div>
       ),
       tag: 'D365 F&O',
+    },
+    {
+      title: 'EdTech App Market Analysis',
+      description:
+        "Analysed EdTech mobile app market data (installs, ratings, reviews) for 42 apps through a full analytics pipeline covering data cleaning, EDA, SQL insights, and K-Means clustering. Segmented apps into 3 performance tiers — identifying top performers like Duolingo and BYJU'S. Built an interactive Power BI dashboard visualising installs, scores, content ratings, and release trends.",
+      period: 'Project',
+      source: 'Personal Project',
+      tools: ['Python', 'pandas', 'NumPy', 'SQL Server', 'Power BI', 'K-Means'],
+      featured: false,
+      github: 'https://github.com/bhagabatabrahma0106-dotcom/EdTech-Analysis',
+      accent: '#8B5CF6',
+      second: '#EC4899',
+      icon: <BarChart2 size={16} />,
+      viz: <EdTechDashboard />,
+      tag: 'ML + BI',
     },
   ];
 

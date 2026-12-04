@@ -51,7 +51,7 @@ const statConfig = [
     second: '#F97316',
     bar: 88,
     tag: 'Power BI Reports',
-    detail: 'DAX measures, Star Schema modeling & KPI storytelling',
+    detail: 'DAX measures, Power Query modeling & interactive KPI views',
   },
   {
     icon: <Trophy size={20} />,
@@ -59,7 +59,7 @@ const statConfig = [
     second: '#EC4899',
     bar: 90,
     tag: 'T-SQL Production',
-    detail: 'CTEs, window functions, and pre/post load validation scripts',
+    detail: 'CTEs, window functions, stored procedures & validation scripts',
   },
   {
     icon: <CheckCircle2 size={20} />,
@@ -67,7 +67,7 @@ const statConfig = [
     second: '#14B8A6',
     bar: 98,
     tag: 'Quality Benchmark',
-    detail: '300+ duplicates eliminated & DAMA-DMBOK metadata mapped',
+    detail: '300+ duplicates removed & Collibra / DAMA-DMBOK metadata mapped',
   },
 ];
 

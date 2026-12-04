@@ -21,6 +21,7 @@ export interface Education {
   institution: string;
   location: string;
   score: string;
+  relevant?: string;
 }
 
 export interface ExperienceItem {
@@ -29,6 +30,7 @@ export interface ExperienceItem {
   location: string;
   period: string;
   type: string;
+  progression?: string;
   bullets: string[];
   tags: string[];
 }
